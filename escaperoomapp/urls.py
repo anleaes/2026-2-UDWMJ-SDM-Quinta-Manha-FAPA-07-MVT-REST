@@ -2,10 +2,12 @@
 from django.contrib import admin
 from django.urls import path, include
 from django.conf import settings
+from rest_framework.authtoken.views import obtain_auth_token
 from django.conf.urls.static import static
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('token-autenticacao/', obtain_auth_token),
 
     # --- URLS DOS APPS ---
     # Cada pessoa remove o "#" somente da linha do(s) seu(s) app(s).
