@@ -4,3 +4,4 @@ pillow
 django-widget-tweaks
 oracledb==3.3.0
 djangorestframework==3.16.0
+django-cors-headers
